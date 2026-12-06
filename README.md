@@ -4,8 +4,8 @@ Measure polymer **spherulite growth rates** and **nucleation density** from micr
 using Meta's [Segment Anything Model 2](https://github.com/facebookresearch/sam2) (SAM 2.1) to
 follow each crystal frame by frame.
 
-It was built for an undergraduate polymer crystallization lab (PEG spherulites growing from the
-melt) where the only record was a **phone video of the microscope's monitor**, so it can also
+It was built for a ThermoKinetics lab where PEG spherulites growing from the
+melt were poorly recorded on a phone video of the microscope's monitor, so it can
 correct for hand shake and perspective and calibrate from the on-screen scale bar.
 
 ![Radius vs time and growth rate for three PEG grades](docs/radius_vs_time.png)
