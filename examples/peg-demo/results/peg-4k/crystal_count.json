@@ -1,0 +1,11 @@
+{
+  "frame": 255,
+  "n_full": 23,
+  "n_edge": 0,
+  "n_uncertain": 0,
+  "edge_rule": "half",
+  "N": 23.0,
+  "um_per_px": 2.8788,
+  "area_mm2": 6.45,
+  "density_per_mm2": 3.565891472868217
+}

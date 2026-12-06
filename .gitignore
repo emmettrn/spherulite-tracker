@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+
+# Large or private data: keep videos, extracted frames and model weights out of git
+*.mov
+*.MOV
+*.mp4
+*.avi
+*.pt
+*.pth
+**/raw/
+**/frames/
+**/rect/
+**/micrographs/
+overlay.mp4
+corners.npy
+
+# Your own experiment folders (the bundled demo under examples/ is kept)
+/results/
+/summary/
+/videos/
+examples/**/summary/

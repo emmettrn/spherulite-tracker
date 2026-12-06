@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spherulite-tracker"
+version = "0.1.0"
+description = "Measure spherulite growth rates and nucleation density from microscope video with SAM 2."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Emmett Normand" }]
+keywords = ["polymer crystallization", "spherulite", "microscopy", "SAM 2", "segmentation", "materials science"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Image Recognition",
+]
+dependencies = [
+  "numpy>=1.23",
+  "scipy>=1.9",
+  "pandas>=1.5",
+  "matplotlib>=3.6",
+  "opencv-python-headless>=4.7",
+  "pillow>=9",
+  "pyyaml>=6",
+]
+
+[project.optional-dependencies]
+# Install PyTorch for your GPU first (https://pytorch.org/get-started/locally/), then SAM 2:
+#   SAM2_BUILD_CUDA=0 pip install "git+https://github.com/facebookresearch/sam2.git"
+sam = ["huggingface_hub>=0.20"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+spherulite = "spherulite_tracker.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/emmettrn/spherulite-tracker"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

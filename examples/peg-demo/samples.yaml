@@ -1,0 +1,31 @@
+# Demo: SAM 2 tracking output for three PEG grades (one spherulite each), so `spherulite fit`
+# can be tried without a GPU or the original videos.
+#   spherulite fit --config examples/peg-demo/samples.yaml
+title: PEG crystallization demo
+results_dir: results
+summary_dir: summary
+
+fps: 1
+time_scale: 1
+
+crystallization_temperature_C: 30
+U_star_J_per_mol: 6000
+reference_sample: PEG 4k
+font: Times New Roman
+
+samples:
+  - name: PEG 4k
+    Tm_C: 61
+    Tg_C: -41
+    nucleation_delay_s: 70
+    color: "#1F77B4"
+  - name: PEG 8k
+    Tm_C: 63
+    Tg_C: -52
+    nucleation_delay_s: 71
+    color: "#D62728"
+  - name: PEG 10k
+    Tm_C: 65
+    Tg_C: -67
+    nucleation_delay_s: 97
+    color: "#E8B800"
